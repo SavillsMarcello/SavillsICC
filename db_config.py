@@ -1,0 +1,2 @@
+server = "ICCServer"
+database = "ICCDatabase"
